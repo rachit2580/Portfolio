@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rachit Gupta | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <nav>
+    <h1>Rachit Gupta</h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li> <!-- Added -->
+        <li><a href="#achievements">Achievements</a></li> <!-- Added -->
+        <li><a href="#contact">To Connect</a></li>
+        <button id="theme-toggle" class="theme-toggle-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+
+    </ul>
+    </nav>
+
+
+    <section id="home" class="hero">
+        <img src="assets/profile.jpg" alt="Rachit">
+        <h2>Hi, I'm Rachit Gupta</h2>
+        <h3 class="typing-text">I'm a <span id="typed"></span></h3>
+        <p>Transforming ideas into meaningful digital experiences with a passion for education and empowering technology.</p>
+        <div class="buttons">
+            <a href="#contact" class="btn">Hire Me</a>
+            <a href="./assets/resume.pdf" download="Resume.pdf" class="btn"> Download CV</a>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/rachit2580" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/rachit2580" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://instagram.com/imrachit.__" target="_blank"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+    <div class="scroll-down-indicator">
+    <span>&#x2193;</span>
+    </div>
+
+
+    <section id="about" class="about-section" data-aos="fade-up">
+        <h2 class="section-title"><i class="fas fa-user"></i> About Me</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="about.jpg" alt="About Rachit">
+            </div>
+            <div class="about-content">
+                <h3>Who am I?</h3>
+                <p>I’m Rachit — a developer, designer, and problem-solver who loves turning ideas into digital realities that feel intuitive, human, and impactful.
+                     My journey with technology began at 18, building small websites out of curiosity. That curiosity grew into a passion for creating solutions that not only work but make people’s lives a little easier, a little brighter.
+
+                    <br> I’m here to craft meaningful digital experiences that connect, inspire, and solve real problems.
+                    <br><br>📌 My Belief: "Technology is meant to empower people, not just impress them."
+
+
+                </p>
+                <h3>My Skills</h3>
+                <div class="skill">
+                    <p>Frontend Development <span>90%</span></p>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                    <p>UI/UX Design <span>85%</span></p>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                    <p>Backend Development <span>75%</span></p>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+                    <p> Problem Solving <span>80%</span></p>
+                    <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+                </div>
+                <div class="skills-tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>JavaScript</span>
+                    <span>AI/ML</span>
+                    <span>Web3</span>
+                    <span>WordPress</span>
+                    <span>Shopify</span>
+                    <span>HTML/CSS</span>
+                    <span>MySQL</span>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects"data-aos="fade-right">
+        <h2 class="section-title"><i class="fas fa-folder-open"></i> Projects</h2>
+        <p>Here are some of my recent projects that showcase my skills and expertise in various technologies.</p>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="assets/project1.jpg" alt="Project 1">
+                <h3>Bug Detection using ML</h3>
+                <a href="#"></a>
+            </div>
+            <div class="project-card">
+                <img src="assets/project2.jpg" alt="Project 2">
+                <h3>E-Voting System (Web3)</h3>
+                We Created a DApp for e-voting using Web3 technology for transparent elections.<br><br>
+               <a href="https://github.com/rachit2580/E-voting-system" target="_blank" class="btn">/>Code</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const typedText = ['Web Developer', 'C++ Programmer', 'AI Enthusiast'];
+        let index = 0, charIndex = 0;
+        let currentText = '', letter = '';
+        const typedElement = document.getElementById('typed');
+
+        function type() {
+            if (index === typedText.length) {
+                index = 0;
+            }
+            currentText = typedText[index];
+            letter = currentText.slice(0, ++charIndex);
+            typedElement.textContent = letter;
+            if (letter.length === currentText.length) {
+                index++;
+                charIndex = 0;
+                setTimeout(type, 1000);
+            } else {
+                setTimeout(type, 150);
+            }
+        }
+        type();
+    </script>
+    <section id="experience" class="exp-edu-section"data-aos="fade-left">
+    <h2 class="section-title"><i class="fas fa-briefcase"></i> Experience & Education</h2>
+    <div class="exp-edu-container">
+        <div class="left-experience">
+            <h3><i class="fas fa-briefcase"></i> Experience</h3>
+            <div class="exp-box">
+                <h4>Google</h4>
+                <p><strong>AIML Virtual Internship (2025)</strong></p>
+                <ul>
+                    <li>Hands-on with Google's AI/ML tools.</li>
+                    <li>Focused on developing practical AI/ML skills.</li>
+                    <li>Gained real-world knowledge in AI & ML applications.</li>
+                </ul>
+            </div>
+            <div class="exp-box">
+                <h4>Palo Alto Networks</h4>
+                <p><strong>Cybersecurity Virtual Internship (2024)</strong></p>
+                <ul>
+                    <li>Monitored network traffic and security alerts.</li>
+                    <li>Identified potential threats and vulnerabilities.</li>
+                    <li>Learned Network Security Implementation & Tools.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-education">
+            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="edu-box">
+                <h4>GLBITM</h4>
+                <p><strong>B.Tech in Computer Science (2022 - Present)</strong></p>
+                <p>Greater Noida, India</p>
+            </div>
+            <div class="edu-box">
+                <h4>Apna College</h4>
+                <p><strong>C++ Programming & Web Development</strong></p>
+                <p>Learned fundamentals of Data Structures & Algorithms in C++.<br>
+                Acquired solid understanding of Frontend & Backend Web Development.<br>
+                Gained industry-relevant problem-solving skills through structured learning paths.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="achievements" class="achievements-section"data-aos="zoom-in">
+    <h2 class="section-title achievements-title"><i class="fas fa-award"></i> Achievements</h2>
+    <div class="counters">
+    <div class="counter-item">
+        <h3 class="counter" data-target="2">0</h3>
+        <p>Projects Completed</p>
+    </div>
+    <div class="counter-item">
+        <h3 class="counter" data-target="2">0</h3>
+        <p>Hackathons</p>
+    </div>
+    <div class="counter-item">
+        <h3 class="counter" data-target="2">0</h3>
+        <p>Internships</p>
+    </div>
+    <div class="counter-item">
+        <h3 class="counter" data-target="4">0</h3>
+        <p>Certificates</p>
+    </div>
+</div>
+
+    <div class="achievement-container">
+        <div class="achievement-card">
+            <img src="supernova.png" alt="Supernova Hackathon" class="achievement-logo">
+            <div class="achievement-content">
+                <h3>Supernova Hackathon 2024</h3>
+                <p>Participated in Supernova Hackathon held at GL Bajaj Institute of Technology & Management, Greater Noida. Built innovative solutions under time constraints and collaborated with like-minded developers.</p>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <img src="google.png" alt="Google Internship" class="achievement-logo">
+            <div class="achievement-content">
+                <h3>Google AI/ML Virtual Internship</h3>
+                <p>Successfully completed Google's AI/ML Virtual Internship 2025, gaining hands-on experience with Google's AI tools and platforms.</p>
+            </div>
+        </div>
+
+        <div class="achievement-card">
+            <img src="paloalto.png" alt="Palo Alto Networks Internship" class="achievement-logo">
+            <div class="achievement-content">
+                <h3>Palo Alto Networks Cybersecurity Internship</h3>
+                <p>Completed Cybersecurity and IoT Virtual Internship with Palo Alto Networks in 2024, focusing on real-world applications and threat analysis.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<footer id="contact" class="footer-section">
+    <div class="footer-container">
+
+        <!-- ===== LEFT SIDE: QUICK LINKS ===== -->
+        <div class="footer-left">
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul class="quick-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#connect">To Connect</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#experience">Education</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ===== RIGHT SIDE: CONTACT INFO + FORM ===== -->
+        <div class="footer-right">
+            <div class="footer-contact-info">
+                <h4>GET IN TOUCH</h4>
+                <p>Email: guptarachit1059@gmail.com</p>
+                <p>Phone: 9511172123</p>
+                <p>Location: Noida, UP, India</p>
+                <div class="social-icons">
+                    <a href="https://github.com/rachit2580" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rachit2580" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-form">
+                <h4>DROP A DM</h4>
+                <form action="https://formspree.io/f/your-form-id" method="POST">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn">Send</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Rachit Gupta | All Rights Reserved.</p>
+    </div>
+</footer>
+<script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('light-mode');
+        const icon = toggleBtn.querySelector('i');
+        icon.classList.toggle('fa-moon');
+        icon.classList.toggle('fa-sun');
+    });
+</script>
+<script>
+    const counters = document.querySelectorAll('.counter');
+    const speed = 150;
+
+    const animateCounters = () => {
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(updateCount, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            updateCount();
+        });
+    };
+
+    let achievementSection = document.querySelector('.counters');
+    let started = false;
+    window.addEventListener('scroll', () => {
+        const sectionTop = achievementSection.offsetTop;
+        const sectionHeight = achievementSection.offsetHeight;
+        if (window.scrollY > (sectionTop - sectionHeight / 1.5) && !started) {
+            animateCounters();
+            started = true;
+        }
+    });
+</script>
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // Animation duration in ms
+    once: true,     // Only animate once
+  });
+</script>
+
+
+
+
+
+</body>
+</html>
